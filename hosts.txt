@@ -1,0 +1,5 @@
+# Список хостов для тестирования
+https://ya.ru
+https://google.com
+https://github.com
+https://example.com
